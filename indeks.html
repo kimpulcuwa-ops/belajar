@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Lengkap</title>
+    <!-- Opsional: Ganti ikon.png dengan file ikon tab browser kamu -->
+    <link rel="shortcut icon" href="ikon.png" type="image/png">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .kartu-biodata {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+        }
+        .header-biru {
+            background: linear-gradient(135deg, #0077b6, #00b4d8);
+            padding: 35px 20px 25px;
+            text-align: center;
+            color: white;
+        }
+        .foto-profil {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffffff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            margin-bottom: 12px;
+            background-color: #caf0f8;
+        }
+        .header-biru h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        .header-biru p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .isi-biodata {
+            padding: 25px 30px;
+        }
+        .judul-bagian {
+            color: #0077b6;
+            font-size: 16px;
+            font-weight: bold;
+            border-bottom: 2px solid #caf0f8;
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+            margin-top: 20px;
+        }
+        .judul-bagian:first-child {
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 7px 0;
+            font-size: 14px;
+            color: #333333;
+            vertical-align: top;
+        }
+        td.label {
+            font-weight: 600;
+            color: #023e8a;
+            width: 40%;
+        }
+        .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .tag {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        .footer {
+            background-color: #f0f9ff;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            color: #0284c7;
+            border-top: 1px solid #e0f2fe;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kartu-biodata">
+        <!-- Bagian Atas (Foto & Nama Utama) -->
+        <div class="header-biru">
+            <!-- Ganti 'profil.jpg' dengan nama file foto kamu -->
+            <img src="profil.jpg" alt="Foto Profil" class="foto-profil">
+            <h1>Kamila Farah</h1>
+            <p>Pelajar | Calon Web Developer</p>
+        </div>
+
+        <!-- Bagian Isi Data Diri -->
+        <div class="isi-biodata">
+            <div class="judul-bagian">Informasi Pribadi</div>
+            <table>
+                <tr>
+                    <td class="label">Nama Lengkap</td>
+                    <td>: Kamila Farah Abdillah</td>
+                </tr>
+                <tr>
+                    <td class="label">Tempat, Tgl Lahir</td>
+                    <td>:Pamekasan, 07 marcg 2011</td>
+                </tr>
+                <tr>
+                    <td class="label">Jenis Kelamin</td>
+                    <td>: Perempuan</td>
+                </tr>
+                <tr>
+                    <td class="label">Agama</td>
+                    <td>: Islam</td>
+                </tr>
+                <tr>
+                    <td class="label">Asal Sekolah</td>
+                    <td>: Sumeru academia</td>
+                </tr>
+                <tr>
+                    <td class="label">Kelas / Jurusan</td>
+                    <td>: X RPL 2</td>
+                </tr>
+                <tr>
+                    <td class="label">Alamat</td>
+                    <td>:Prancis</td>
+                </tr>
+                <tr>
+                    <td class="label">Email</td>
+                    <td>: kamila.farah@email.com</td>
+                </tr>
+                <tr>
+                    <td class="label">Instagram</td>
+                    <td>: @kamila_farah</td>
+                </tr>
+            </table>
+
+            <div class="judul-bagian">Hobi & Minat</div>
+            <div class="tag-container">
+                <span class="tag">Coding Web</span>
+                <span class="tag">Desain Grafis</span>
+                <span class="tag">Futsal</span>
+                <span class="tag">Fotografi</span>
+                <span class="tag">Membaca Komik</span>
+            </div>
+
+            <div class="judul-bagian">Motto Hidup</div>
+            <p style="font-size: 14px; color: #444; font-style: italic; line-height: 1.5;">
+                "life is a test, i didn't study."
+            </p>
+        </div>
+
+        <!-- Bagian Bawah -->
+        <div class="footer">
+            Dibuat dengan HTML & CSS di VS Code
+        </div>
+    </div>
+
+</body>
+</html>
